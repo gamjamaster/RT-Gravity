@@ -1,0 +1,14 @@
+# Build output (contains CMake cache, compiled binaries, and FetchContent deps)
+build/
+
+# ImGui layout file (generated at runtime)
+imgui.ini
+out/
+.cache/
+
+# VS Code
+.vscode/
+
+# MSVC / CMake artifacts
+*.vcxproj.user
+CMakeSettings.json
